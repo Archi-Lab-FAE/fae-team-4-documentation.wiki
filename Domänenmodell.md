@@ -1,0 +1,1 @@
+![Domänenmodell](https://github.com/Archi-Lab-FAE/fae-team-4-documentation/blob/master/bilder/Klassendiagramm_G4.png)
