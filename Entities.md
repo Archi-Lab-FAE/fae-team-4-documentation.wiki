@@ -1,7 +1,6 @@
 | Entity                    | Eigenschaft  | Erlärung                                                                                                    |
 |---------------------------|--------------|-------------------------------------------------------------------------------------------------------------|
 | DementiellErkranktePerson |              | Wird für die Alarmierung der Angehörigen benötigt                                                           |
-|                           | id           | Mapping Hilferuf auf Person                                                                                 |
 |                           | trackerId    | Wird von Service, der tracker anlegt, erstellt. Deshalb einfacher String                                    |
 |                           | position     | Die zuletzt über Kafka übermittlete Position                                                                |
 |                           |              |                                                                                                             |
