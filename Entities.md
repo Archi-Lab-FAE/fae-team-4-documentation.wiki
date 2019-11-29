@@ -1,10 +1,3 @@
----
-layout: post
-title: Team4 Entity Decision
-author: team4
-categories: team4
----
-
 | Entity                    | Eigenschaft  | Erlärung                                                                                                    |
 |---------------------------|--------------|-------------------------------------------------------------------------------------------------------------|
 | DementiellErkranktePerson |              | Wird für die Alarmierung der Angehörigen benötigt                                                           |
