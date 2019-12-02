@@ -1,4 +1,1 @@
-#### Anmerkungen SB 29.11. (bitte nach Bearbeitung löschen)
-* Wirkt wie "Default Text vergessen zu löschen" :-)
-
-Welcome to the fae-team-4-documentation wiki!
+Die Domäne Alarmknopf-Hilferuf dreht sich um die Erstellung von Alarmknopf-Hilferufen, falls einer der Alarmknöpfe gedrückt worden ist. Die Alarmknöpfe sind in Form von kleinen Hardware-Buzzern in teilnehmenden Geschäften der Ortschaft verteilt. Hier können Mitarbeiter den Knopf, wenn sie den Eindruck haben, dass eine dementiell veränderte Person desorientiert ist, drücken. In diesem Fall werden die Angehörige dieser Personen informiert, damit sie sich um das Problem kümmern können. Die Registrierung von neuen Alarmknöpfen wird auch von der Domäne übernommen. 
