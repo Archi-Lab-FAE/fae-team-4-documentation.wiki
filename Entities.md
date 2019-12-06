@@ -22,8 +22,3 @@
 | Breitengrad               |              | Kapsel für den Breitengrad                                                                                  |
 |                           | breitengrad  |                                                                                                             |
 
-# Mapping von Kafka-Events auf die Entities
-* Neue Position -> Update der letzten erfassten Position in DementiellErkranktePerson-Entity
-* Knopfdruck -> Ausführung der Business-Logik und ggf. Erstellung eines [AlarmknopfHilferuf](https://github.com/Archi-Lab-FAE/fae-global-documentation/blob/master/2019-11-18-Glossary-Alarmknopf-Hilferuf.md).
-
-
