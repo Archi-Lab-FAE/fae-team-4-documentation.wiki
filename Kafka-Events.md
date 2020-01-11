@@ -1,4 +1,7 @@
-Wir wollen in Zukunft folgende Kafka Events konsumieren bzw. emitten:
+# Wir Konsumieren die Events zu Trackern, um unsere Datenbank aktuell zu halten.
+Ggf. konsumieren wir auch die Events zur Person, je nachdem, wie die Events von Team 1 aufgebaut werden.
 
-* Create + Delete von Trackern zur Aktualisierung der Datenbank
-* AlarmknopfHilferuf wird von uns emittet
+# AlarmknopfHilferuf wird von uns emittet Topic: alarmknopfhilferuf
+Neben den Attributen aus der Global decision enthält das Event:
+id: Standart UUID als String
+trackerId: Id des gemeldeten Trackers
