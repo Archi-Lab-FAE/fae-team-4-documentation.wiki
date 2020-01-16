@@ -1,3 +1,3 @@
 Unser [ELSI assesment](https://github.com/Archi-Lab-FAE/fae-team-4-documentation/blob/master/ILA%20as%20an%20ELSI%20Assessment.xlsm)  
-Wir konzentrierten uns auf die demenziell veränderte Person, Button User, das Geschäft, in dem ein Button aufgestellt wird und die Gesellschaft l.  
+Wir konzentrierten uns auf die demenziell veränderte Person, Button User, das Geschäft, in dem ein Button aufgestellt wird und die Gesellschaft.  
 Erstellt haben wir noch zusätzliche Ziele & Risiken, bevor wir uns den Requirements widmeten. Anschließend haben wir aus den Requirements epics gebildet.
