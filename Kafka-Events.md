@@ -4,6 +4,17 @@ Ggf. konsumieren wir auch die Events zur Person, je nachdem, wie die Events von 
 # AlarmknopfHilferuf wird von uns emittet 
 Topic: **alarmknopfhilferuf**  
 
-Neben den Attributen aus der Global decision enthält das Event:
-1. id: Standart UUID als String
-1. trackerId: Id des gemeldeten Trackers
+Das Event sieht folgendermaßen aus:
+```json
+{
+  "id" : "0c16e256-1961-4d20-a57e-2ce09b09e6f2",
+  "key" : "a07af240-7fea-4deb-bdd4-fc4a7dcf6ba9",
+  "version" : 1,
+  "timestamp" : "2020-01-18T01:46:59.806",
+  "type" : "alarmknopf-hilferuf-ausgeloest",
+  "payload" : {
+    "trackerId" : "myTestTrackerId",
+    "id" : "a07af240-7fea-4deb-bdd4-fc4a7dcf6ba9"
+  }
+```
+}
