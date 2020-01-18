@@ -16,5 +16,5 @@ Das Event sieht folgendermaßen aus:
     "trackerId" : "myTestTrackerId",
     "id" : "a07af240-7fea-4deb-bdd4-fc4a7dcf6ba9"
   }
-```
 }
+```
