@@ -1,0 +1,2 @@
+Mit [Node Red](https://node-red.fae.archi-lab.io/#flow/8b000930.767798) bilden wir die Registrierung eines Alarmknopfes sowie die Auslösung virtuell ab.  
+Weiterhin können dort Kafa Events beobachtet werden.
