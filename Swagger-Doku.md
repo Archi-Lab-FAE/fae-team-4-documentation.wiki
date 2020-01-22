@@ -1,0 +1,1 @@
+[Swagger Doku](https://api.fae.archi-lab.io/fae-team-4-service/swagger-ui/index.html?url=/fae-team-4-service/v3/api-docs)
