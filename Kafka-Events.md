@@ -1,7 +1,7 @@
 # Wir Konsumieren die Events zu Trackern, um unsere Datenbank aktuell zu halten.
 Ggf. konsumieren wir auch die Events zur Person, je nachdem, wie die Events von Team 1 aufgebaut werden.
 
-# AlarmknopfHilferuf wird von uns emittet 
+# AlarmknopfHilferuf wird von uns emittelt 
 Topic: **alarmknopfhilferuf**  
 
 Das Event sieht folgendermaßen aus:
