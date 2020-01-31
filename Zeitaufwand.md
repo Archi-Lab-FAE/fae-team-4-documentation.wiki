@@ -1,0 +1,1 @@
+![](https://github.com/Archi-Lab-FAE/fae-team-4-documentation/blob/master/bilder/Zeitaufwand.PNG?raw=true)
